@@ -1,12 +1,12 @@
 package com.nurullahorak.tutorialsCore_3.other;
 
-import com.nurullahorak.tutorialsCore_3.same.Person;
+import com.nurullahorak.tutorialsCore_3.same.Doctor;
 
-public class Student {
+public class AccessModifierClass {
     static void main() {
-        Person person = new Person();
+        Doctor doctor = new Doctor();
 
-        System.out.println(person.publicData);
+        System.out.println(doctor.publicData);
         //System.out.println(person.privateData);
         //System.out.println(person.protectedData);
         //System.out.println(person.defaultData);

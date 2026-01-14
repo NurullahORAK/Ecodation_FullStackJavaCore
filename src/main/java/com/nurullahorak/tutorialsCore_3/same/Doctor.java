@@ -1,6 +1,6 @@
 package com.nurullahorak.tutorialsCore_3.same;
 
-public class Person {
+public class Doctor {
     public String publicData = "public verilerim";
     private String privateData = "private verilerim";
     protected String protectedData = "protected verilerim";
@@ -8,11 +8,11 @@ public class Person {
 
 
     static void main() {
-        Person person = new Person();
+        Doctor doctor = new Doctor();
 
-        System.out.println(person.publicData);
-        System.out.println(person.privateData);
-        System.out.println(person.protectedData);
-        System.out.println(person.defaultData);
+        System.out.println(doctor.publicData);
+        System.out.println(doctor.privateData);
+        System.out.println(doctor.protectedData);
+        System.out.println(doctor.defaultData);
     }
 }
